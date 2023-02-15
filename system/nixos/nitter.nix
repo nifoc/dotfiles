@@ -31,8 +31,6 @@ in
       LockPersonality = true;
       MemoryDenyWriteExecute = true;
       PrivateDevices = true;
-      # A private user cannot have process capabilities on the host's user
-      # namespace and thus CAP_NET_BIND_SERVICE has no effect.
       PrivateUsers = true;
       ProcSubset = "pid";
       ProtectClock = true;
