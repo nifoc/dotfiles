@@ -71,10 +71,9 @@ in
     dhcpcd.denyInterfaces = [ "veth*" ];
 
     timeServers = [
-      "ntp1.hetzner.de"
-      "ntp2.hetzner.com"
-      "ntp3.hetzner.net"
-      "time.cloudflare.com"
+      "ptbtime1.ptb.de"
+      "ptbtime2.ptb.de"
+      "ptbtime3.ptb.de"
     ];
   };
 
