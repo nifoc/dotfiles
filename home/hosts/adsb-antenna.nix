@@ -1,8 +1,5 @@
 args@{ pkgs, ... }:
 
-let
-  secret = import ../../secret/hosts/adsb-antenna.nix;
-in
 {
   imports = [
     ../programs/fish.nix
