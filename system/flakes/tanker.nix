@@ -1,15 +1,13 @@
-{ nixpkgs, deploy-rs, home-manager, agenix, inputs, ... }:
+{ nixpkgs, disko, deploy-rs, home-manager, agenix, attic, inputs, ... }:
 
 let
   default-system = "x86_64-linux";
 
-  overlay-attic = inputs.attic.overlays.default;
   overlay-deploy-rs = _: _: { inherit (deploy-rs.packages.${default-system}) deploy-rs; };
   overlay-nifoc = inputs.nifoc-overlay.overlay;
 
   nixpkgsConfig = {
     overlays = [
-      overlay-attic
       overlay-deploy-rs
       overlay-nifoc
     ];
@@ -28,11 +26,15 @@ rec {
   system = nixpkgs.lib.nixosSystem {
     system = default-system;
     modules = [
-      ../hosts/sail.nix
+      disko.nixosModules.disko
+
+      ../hosts/tanker.nix
 
       home-manager.nixosModules.home-manager
 
       agenix.nixosModules.default
+
+      attic.nixosModules.atticd
 
       {
         nixpkgs = nixpkgsConfig;
@@ -40,13 +42,13 @@ rec {
         nix.registry.nixpkgs.flake = nixpkgs;
         home-manager.useGlobalPkgs = true;
         home-manager.useUserPackages = true;
-        home-manager.users.daniel = import ../../home/hosts/sail.nix;
+        home-manager.users.daniel = import ../../home/hosts/tanker.nix;
       }
     ];
   };
 
   deployment = {
-    hostname = "sail";
+    hostname = "94.130.142.168";
     sshUser = "root";
     remoteBuild = true;
     autoRollback = false;

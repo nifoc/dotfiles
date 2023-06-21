@@ -15,8 +15,17 @@
     };
 
     certs = {
-      "cache.daniel.sx" = {
-        domain = "*.cache.daniel.sx";
+      "kempkens.io" = {
+        domain = "*.kempkens.io";
+      };
+
+      "daniel.sx" = {
+        domain = "*.daniel.sx";
+        extraDomainNames = [ "*.cache.daniel.sx" ];
+      };
+
+      "nifoc.pw" = {
+        domain = "*.nifoc.pw";
       };
     };
   };

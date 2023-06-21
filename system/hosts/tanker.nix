@@ -1,26 +1,59 @@
-args@{ pkgs, config, lib, ... }:
+args@{ pkgs, config, ... }:
 
 let
-  secret = import ../../secret/hosts/attic.nix;
+  secret = import ../../secret/hosts/tanker.nix;
   ssh-keys = import ../shared/ssh-keys.nix;
 in
 {
   imports = [
-    ../../hardware/hosts/attic.nix
-    ../../agenix/hosts/attic/config.nix
+    ../../hardware/hosts/tanker.nix
+    ../nixos/zfs.nix
+    ../../agenix/hosts/tanker/config.nix
     ../shared/show-update-changelog.nix
     ../nixos/ssh.nix
 
     ../nixos/git.nix
 
-    ../nixos/acme-attic.nix
+    ../nixos/acme-tanker.nix
     ../nixos/nginx.nix
+    ../nixos/postgresql.nix
+    ../nixos/elasticsearch.nix
+    ../nixos/mosquitto.nix
+    ../nixos/container.nix
+
+    ../nixos/anonymous-overflow.nix
+
+    ../nixos/atuin-sync.nix
 
     (import ../nixos/atticd.nix (args // { inherit secret; }))
 
+    ../nixos/fedifetcher.nix
+
     (import ../nixos/home-proxy.nix (args // { inherit secret; }))
 
+    ../nixos/invidious.nix
+
+    (import ../nixos/libreddit.nix (args // { inherit secret; }))
+
+    ../nixos/mastodon.nix
+
+    ../nixos/miniflux.nix
+
+    (import ../nixos/nitter.nix (args // { inherit secret; }))
+
+    (import ../nixos/ntfy-sh.nix (args // { inherit secret; }))
+
+    ../nixos/rimgo.nix
+
+    ../nixos/synapse.nix
+
     ../nixos/tailscale.nix
+
+    ../nixos/websites-tanker.nix
+
+    ../../container/matrix
+    ../../container/proxitok
+    ../../container/weewx
   ];
 
   system.stateVersion = "22.11";
@@ -67,10 +100,9 @@ in
     binfmt.emulatedSystems = [ "aarch64-linux" ];
   };
 
-  zramSwap.enable = true;
-
   networking = {
-    hostName = "attic";
+    hostName = "tanker";
+    hostId = "d89f488a";
     useNetworkd = true;
 
     extraHosts = ''
@@ -83,13 +115,23 @@ in
 
     networks = {
       "10-wan" = {
-        matchConfig.Name = "enp1s0";
-        networkConfig = {
-          DHCP = "ipv4";
-          Address = "2a01:4f8:c0c:fa14::1/64";
-          Gateway = "fe80::1";
-        };
+        matchConfig.Name = "enp41s0";
+        address = [
+          "94.130.142.168/26"
+          "2a01:4f8:13b:2d81::2/64"
+        ];
+        gateway = [
+          "94.130.142.129"
+          "fe80::1"
+        ];
         linkConfig.RequiredForOnline = "routable";
+
+        dns = [
+          "185.12.64.1"
+          "185.12.64.2"
+          "2a01:4ff:ff00::add:1"
+          "2a01:4ff:ff00::add:2"
+        ];
 
         ntp = [
           "ntp1.hetzner.de"
@@ -97,26 +139,18 @@ in
           "ntp3.hetzner.net"
         ];
       };
-
-      "20-private" = {
-        matchConfig.Name = "enp7s0";
-        networkConfig = {
-          DHCP = "ipv4";
-          IPv6AcceptRA = false;
-        };
-        linkConfig.RequiredForOnline = "routable";
-      };
     };
 
     wait-online.extraArgs = [
-      "--interface=enp1s0"
-      "--interface=enp7s0"
+      "--interface=enp41s0"
     ];
   };
 
   services.journald.extraConfig = ''
-    SystemMaxUse=1G
+    SystemMaxUse=4G
   '';
+
+  services.zfs.autoScrub.enable = true;
 
   documentation = {
     nixos.enable = false;
@@ -124,10 +158,11 @@ in
   };
 
   programs.fish.enable = true;
+  programs.htop.enable = true;
 
   users.users = {
     root = {
-      openssh.authorizedKeys.keys = [ ssh-keys.Hetzner ];
+      openssh.authorizedKeys.keys = [ ssh-keys.Hetzner ssh-keys.BackupTanker ];
     };
 
     daniel = {
