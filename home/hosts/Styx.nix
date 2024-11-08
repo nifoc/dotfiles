@@ -53,7 +53,7 @@ in
     stateVersion = "22.11";
 
     packages = with pkgs; [
-      _1password
+      _1password-cli
       arp-scan
       curlHTTP3
       dasel
