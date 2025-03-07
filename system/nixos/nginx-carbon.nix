@@ -2,8 +2,6 @@
 
 {
   services.nginx = {
-    clientMaxBodySize = "40M";
-
     virtualHosts."default.networked.systems" = {
       listen = [
         {
