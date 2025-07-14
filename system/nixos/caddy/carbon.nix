@@ -6,12 +6,20 @@
 
 lib.mkIf (config.networking.hostName == "carbon") {
   services.caddy = {
-    virtualHosts."default.networked.systems" = {
-      useACMEHost = "networked.systems";
+    virtualHosts = {
+      "default.networked.systems" = {
+        useACMEHost = "networked.systems";
 
-      extraConfig = ''
-        respond "I'm a teapot" 418
-      '';
+        extraConfig = ''
+          respond "I'm a teapot" 418
+        '';
+      };
+
+      "*.kempkens.network" = {
+        extraConfig = ''
+          respond "I'm a teapot" 418
+        '';
+      };
     };
 
     globalConfig = ''
