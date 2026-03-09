@@ -1,10 +1,13 @@
-{ config, ... }:
+{ config, domain, ... }:
 
 {
   virtualisation.quadlet.containers.slidgnal = {
     containerConfig = {
       image = "codeberg.org/slidge/slidgnal:latest-arm64";
-      exec = "--jid $SLIDGNAL_JID --secret $SLIDGNAL_SECRET";
+      exec = "--jid signal.${domain} --secret $SLIDGNAL_SECRET";
+      environments = {
+        SLIDGE_MAM_MAX_DAYS = "3650";
+      };
       environmentFiles = [ config.age.secrets.prosody-environment.path ];
       volumes = [
         "/var/lib/slidge/slidgnal:/var/lib/slidge"
