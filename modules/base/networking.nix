@@ -59,13 +59,15 @@
           useNetworkd = true;
         };
 
-        systemd.network = {
-          enable = true;
-        };
+        systemd.network.enable = true;
 
-        services.udev.extraRules = ''
-          ATTR{address}=="${cfg.default.mac}", NAME="${cfg.default.name}"
-        '';
+        services = {
+          networkd-dispatcher.enable = true;
+
+          udev.extraRules = ''
+            ATTR{address}=="${cfg.default.mac}", NAME="${cfg.default.name}"
+          '';
+        };
       };
   };
 }
