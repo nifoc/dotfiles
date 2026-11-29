@@ -29,7 +29,6 @@
 
     niks3.inputs = {
       nixpkgs.follows = "nixpkgs";
-      treefmt-nix.follows = "treefmt-nix";
     };
 
     run0-sudo-shim.inputs = {
