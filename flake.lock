@@ -327,11 +327,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795745121,
-        "narHash": "sha256-NHgD1yBywI1bmilgDxwq64sg3VegAwc2NFIg1VrCZZU=",
-        "rev": "ba7797c71632307262579155b42e01f9c564c928",
+        "lastModified": 1796004236,
+        "narHash": "sha256-v1cV6TE2oW+FzeVigHLmjUdjB5f7yLeSKu3m6GgwuKQ=",
+        "rev": "eda5f01ba5de4db087a56b626b089f5404fa7483",
         "type": "tarball",
-        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/ba7797c71632307262579155b42e01f9c564c928.tar.gz?rev=ba7797c71632307262579155b42e01f9c564c928"
+        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/eda5f01ba5de4db087a56b626b089f5404fa7483.tar.gz?rev=eda5f01ba5de4db087a56b626b089f5404fa7483"
       },
       "original": {
         "type": "tarball",
@@ -381,11 +381,11 @@
     },
     "nixos-unstable-small": {
       "locked": {
-        "lastModified": 1795899107,
-        "narHash": "sha256-BEEpJbPLoM6KfUx7CgBLMQts3G3bYCU0qyY0e8Q+uOU=",
-        "rev": "6e1caf37ba8520f7bdae00ffc6abbc59ca8a4924",
+        "lastModified": 1795991173,
+        "narHash": "sha256-VJGTXOMLkuGYly0YNXeyN+kbgkai00q2UWB6mSKEVTk=",
+        "rev": "196da2b05cc76258c89fde68c8f4bc07cc5a894f",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1132221.6e1caf37ba85/nixexprs.tar.xz?lastModified=1795899107&rev=6e1caf37ba8520f7bdae00ffc6abbc59ca8a4924"
+        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1132932.196da2b05cc7/nixexprs.tar.xz?lastModified=1795991173&rev=196da2b05cc76258c89fde68c8f4bc07cc5a894f"
       },
       "original": {
         "type": "tarball",
@@ -394,11 +394,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795440876,
-        "narHash": "sha256-FjoW85+KRMxB9KKR+QUI0yqHstzugV8jd6oA0t/eK/I=",
-        "rev": "332be32d7d0c4a8958a51915e145e99171b16107",
+        "lastModified": 1795959198,
+        "narHash": "sha256-5EFZaov0q2rc2+iyo6SZwY8qZcJ/TjB0v9i/UniJoZI=",
+        "rev": "d9479961b0aad699cf4ab2f6b5b4d8751dabeaea",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1128667.332be32d7d0c/nixexprs.tar.xz?lastModified=1795440876&rev=332be32d7d0c4a8958a51915e145e99171b16107"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1132592.d9479961b0aa/nixexprs.tar.xz?lastModified=1795959198&rev=d9479961b0aad699cf4ab2f6b5b4d8751dabeaea"
       },
       "original": {
         "type": "tarball",
