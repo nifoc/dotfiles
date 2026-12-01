@@ -17,10 +17,19 @@
       make-shells.default = {
         name = "dotfiles";
 
-        packages = with pkgs; [
-          (inputs'.agenix.packages.agenix.override { nix = pkgs.lixPackageSets.latest.lix; })
-          just
-        ];
+        packages =
+          let
+            inherit (pkgs) age;
+          in
+          with pkgs;
+          [
+            age
+            (inputs'.agenix.packages.agenix.override {
+              inherit age;
+              nix = pkgs.lixPackageSets.latest.lix;
+            })
+            just
+          ];
 
         env.REMOTE_REPO_TYPE = "forgejo";
       };
