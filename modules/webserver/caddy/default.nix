@@ -132,13 +132,19 @@
           );
         };
 
-        systemd.services.caddy = lib.mkIf config.services.tailscale.enable {
-          requires = lib.mkAfter [ "tailscale-online.target" ];
-          after = lib.mkAfter [ "tailscale-online.target" ];
-
-          serviceConfig = {
-            TimeoutStartSec = 240;
-          };
+        systemd.services.caddy = {
+          requires = lib.mkAfter (
+            [
+              "time-sync.target"
+            ]
+            ++ (lib.optionals config.services.tailscale.enable [ "tailscale-online.target" ])
+          );
+          after = lib.mkAfter (
+            [
+              "time-sync.target"
+            ]
+            ++ (lib.optionals config.services.tailscale.enable [ "tailscale-online.target" ])
+          );
         };
 
         networking.firewall.interfaces =
