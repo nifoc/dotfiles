@@ -56,7 +56,7 @@
             ];
             networks = [ "host" ];
 
-            shmSize = "512mb";
+            shmSize = "576mb";
             stopTimeout = 30;
             podmanArgs = [ "--privileged" ];
           };
