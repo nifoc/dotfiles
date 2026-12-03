@@ -64,11 +64,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1796024480,
-        "narHash": "sha256-cMd3ms/S7i6ZXwpuUDJOCQIRfCxoFZi2swyE1cbLsiw=",
+        "lastModified": 1796262386,
+        "narHash": "sha256-u5jQ1kA35VAN0PeLIEAvfUiUYUS4xrhGW9WmXqn2qCw=",
         "owner": "denful",
         "repo": "den",
-        "rev": "e52998ab8ecf49f7490686b76fb8e18319b633d9",
+        "rev": "d3ae8f9d173ff0f156950ea9ed96e42ec3e2a80e",
         "type": "github"
       },
       "original": {
@@ -192,11 +192,11 @@
     },
     "flake-file": {
       "locked": {
-        "lastModified": 1792905615,
-        "narHash": "sha256-KdGEzlRQPHBbNPD+AChjry8eWEx0TCrGKy1Hkacj+bA=",
+        "lastModified": 1796241694,
+        "narHash": "sha256-AShOpvtpN9K0AfevWIlV6yjnL6Nb2tUsp4gjPVqs6t8=",
         "owner": "denful",
         "repo": "flake-file",
-        "rev": "7b08dbc223bb1a758a515aad9653a6bf196bc772",
+        "rev": "14e9d8273253aaa23477b3b2ac039db6922f307a",
         "type": "github"
       },
       "original": {
@@ -268,11 +268,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796206379,
-        "narHash": "sha256-Z+u6dgTfVBXKv9xWGMzQif/OOcCyhJhVuqHYYIzYuA0=",
+        "lastModified": 1796230872,
+        "narHash": "sha256-9a7gXi6n3D0sDrTLAxe7nPuGnORAJLEUD5RdYAnQaIs=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "295f61acff826eaff102259e13a929d6d35bea12",
+        "rev": "143473a3f5ea6e53c3b3160ea2fa1bf0d57c2440",
         "type": "github"
       },
       "original": {
@@ -324,11 +324,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796176983,
-        "narHash": "sha256-Y25wTgvygAR3SX0gYK/Uzp0CqcjJNPNiQqxNkbac2o8=",
-        "rev": "5d75e84d68b835085ea1bda0805c1959728ed440",
+        "lastModified": 1796263366,
+        "narHash": "sha256-hqHE6egKpUw+4nwB4JszeKvbHkS8ROpU8EXPLvMjh58=",
+        "rev": "246c5dfef3787bad7cf53359ebb1515de3787eb6",
         "type": "tarball",
-        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/5d75e84d68b835085ea1bda0805c1959728ed440.tar.gz?rev=5d75e84d68b835085ea1bda0805c1959728ed440"
+        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/246c5dfef3787bad7cf53359ebb1515de3787eb6.tar.gz?rev=246c5dfef3787bad7cf53359ebb1515de3787eb6"
       },
       "original": {
         "type": "tarball",
@@ -378,11 +378,11 @@
     },
     "nixos-unstable-small": {
       "locked": {
-        "lastModified": 1796207102,
-        "narHash": "sha256-yWg+5Ae21g4jXATui1j6LoUwFRfDrS++e8/pe5O8fr0=",
-        "rev": "43844b09b2316c3e6c5949429378742b263e003d",
+        "lastModified": 1796234844,
+        "narHash": "sha256-fpX2CmZMsLY+o6WqbgcYNbuNyniq/gT/EIB+Fm11Hb8=",
+        "rev": "5b4e9b5911cd70c145bee33850177c4f1911c6ad",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1134642.43844b09b231/nixexprs.tar.xz?lastModified=1796207102&rev=43844b09b2316c3e6c5949429378742b263e003d"
+        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1134806.5b4e9b5911cd/nixexprs.tar.xz?lastModified=1796234844&rev=5b4e9b5911cd70c145bee33850177c4f1911c6ad"
       },
       "original": {
         "type": "tarball",
