@@ -49,11 +49,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796097184,
-        "narHash": "sha256-ODt8fCTzG7Ijfja5S9j9Ea9Gle0XJrbeVRwuCG58ut8=",
+        "lastModified": 1796352728,
+        "narHash": "sha256-WCJhx2FSyKfD6WUafVV0uQdMSzxHh6deihCY1P5zvRg=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "1722c669c27ac41528d73e4933f4bbede026f34b",
+        "rev": "577bc862f3874459327c8b4cdf40c276c7e3f496",
         "type": "github"
       },
       "original": {
@@ -64,11 +64,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1796262386,
-        "narHash": "sha256-u5jQ1kA35VAN0PeLIEAvfUiUYUS4xrhGW9WmXqn2qCw=",
+        "lastModified": 1796340810,
+        "narHash": "sha256-SSOuZpWLCbkrn7aW0RhyUZwX4Ee1GqlsQYf4OtXQguE=",
         "owner": "denful",
         "repo": "den",
-        "rev": "d3ae8f9d173ff0f156950ea9ed96e42ec3e2a80e",
+        "rev": "34a03556065c7b37b5547a8c28b4e52e72c6b6e1",
         "type": "github"
       },
       "original": {
@@ -109,11 +109,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796115989,
-        "narHash": "sha256-W5djLMHzZZrULcwjbXpzFixlRhHGJjwXqPf4x2hJJ7g=",
+        "lastModified": 1796281544,
+        "narHash": "sha256-CT1vsOeV8mle9MpU6NzbL2B4jhs4sFP/cPwxvG07UuI=",
         "owner": "Mic92",
         "repo": "direnv-instant",
-        "rev": "26c3bec3a8ffb3e354f118bb491ea18c093ab4d6",
+        "rev": "4dd59356cb048c8d9909de255e1481ca215408e0",
         "type": "github"
       },
       "original": {
@@ -268,11 +268,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796230872,
-        "narHash": "sha256-9a7gXi6n3D0sDrTLAxe7nPuGnORAJLEUD5RdYAnQaIs=",
+        "lastModified": 1796309565,
+        "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "143473a3f5ea6e53c3b3160ea2fa1bf0d57c2440",
+        "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
         "type": "github"
       },
       "original": {
@@ -324,11 +324,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796263366,
-        "narHash": "sha256-hqHE6egKpUw+4nwB4JszeKvbHkS8ROpU8EXPLvMjh58=",
-        "rev": "246c5dfef3787bad7cf53359ebb1515de3787eb6",
+        "lastModified": 1796349797,
+        "narHash": "sha256-JSNfSIit+UCCopS1BzZnM8KJ1fU/vyumk32Bg8u9kw0=",
+        "rev": "23741565211a5ec9524eb3e3daae64ebadc80ea7",
         "type": "tarball",
-        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/246c5dfef3787bad7cf53359ebb1515de3787eb6.tar.gz?rev=246c5dfef3787bad7cf53359ebb1515de3787eb6"
+        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/23741565211a5ec9524eb3e3daae64ebadc80ea7.tar.gz?rev=23741565211a5ec9524eb3e3daae64ebadc80ea7"
       },
       "original": {
         "type": "tarball",
@@ -342,11 +342,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796114239,
-        "narHash": "sha256-pe1pmLJQyt+KaqCeCTCP3tJFJ5PSjtJoUy+z3IALH6A=",
+        "lastModified": 1796279540,
+        "narHash": "sha256-YEbsjR1g5ooKAdVQQ2dukpUlXiwVpnuOk09iRzJeb1k=",
         "owner": "Mic92",
         "repo": "niks3",
-        "rev": "2bbb03e34deea773cf15f1ea3164e23d0c874a8a",
+        "rev": "726e36234cbbf11822424c60c26627bf0a3fd2c2",
         "type": "github"
       },
       "original": {
@@ -378,11 +378,11 @@
     },
     "nixos-unstable-small": {
       "locked": {
-        "lastModified": 1796234844,
-        "narHash": "sha256-fpX2CmZMsLY+o6WqbgcYNbuNyniq/gT/EIB+Fm11Hb8=",
-        "rev": "5b4e9b5911cd70c145bee33850177c4f1911c6ad",
+        "lastModified": 1796322375,
+        "narHash": "sha256-3bpa/0H3GljbvzmpGo8yIV1yQsTUoKj6cgRwZc+g+GE=",
+        "rev": "b9114e674ba25459f5bf7f6f7d2db5afc30faccb",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1134806.5b4e9b5911cd/nixexprs.tar.xz?lastModified=1796234844&rev=5b4e9b5911cd70c145bee33850177c4f1911c6ad"
+        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1135478.b9114e674ba2/nixexprs.tar.xz?lastModified=1796322375&rev=b9114e674ba25459f5bf7f6f7d2db5afc30faccb"
       },
       "original": {
         "type": "tarball",
@@ -503,11 +503,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795894162,
-        "narHash": "sha256-gd/ELBtxxNGVD6f4pGBsQw3E/Yd6u0qfbZHT2E7NGvQ=",
+        "lastModified": 1796276933,
+        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "36bb2486e0426bb2b4bee60f62378aa45f8a74e2",
+        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
         "type": "github"
       },
       "original": {
