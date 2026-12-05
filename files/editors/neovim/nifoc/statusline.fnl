@@ -228,8 +228,7 @@
                                            (.. " " self.warnings spacer))))
                            :hl {:fg colors.yellow}}
                         4 {:provider (fn [self]
-                                       (let [spacer (if (> self.hints 0) " "
-                                                        "")]
+                                       (let [spacer (if (> self.hints 0) " " "")]
                                          (when (> self.info 0)
                                            (.. " " self.info spacer))))
                            :hl {:fg colors.cyan}}

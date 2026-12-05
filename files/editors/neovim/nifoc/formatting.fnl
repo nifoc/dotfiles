@@ -32,7 +32,8 @@
 
   (fn mod.active? []
     (let [ft vim.bo.filetype]
-      (if (= b.nifoc_formatter_disabled 1) false
+      (if (= b.nifoc_formatter_disabled 1)
+          false
           (or (has-formatter-config? ft) (format-with-lsp? ft)))))
 
   (fn mod.maybe-format-buffer [bufnr]
