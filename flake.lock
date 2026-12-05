@@ -376,30 +376,17 @@
         "type": "github"
       }
     },
-    "nixos-unstable-small": {
+    "nixpkgs": {
       "locked": {
-        "lastModified": 1796468388,
-        "narHash": "sha256-smgZ7LAnIegKrTYbtujAxkFD8KsHoAQBEJVDkbo0XUg=",
-        "rev": "3bd1b9a1e018169eabe8a0ebc3954679b3abe76a",
+        "lastModified": 1796497244,
+        "narHash": "sha256-hnNe7c1KugkYvnY/Z18k6xFTGQBVN2SiDutNYsSDrxE=",
+        "rev": "d9de78928f73d383d88bf4a88ed919277fad33fb",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1136634.3bd1b9a1e018/nixexprs.tar.xz?lastModified=1796468388&rev=3bd1b9a1e018169eabe8a0ebc3954679b3abe76a"
+        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1136906.d9de78928f73/nixexprs.tar.xz?lastModified=1796497244&rev=d9de78928f73d383d88bf4a88ed919277fad33fb"
       },
       "original": {
         "type": "tarball",
         "url": "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.xz"
-      }
-    },
-    "nixpkgs": {
-      "locked": {
-        "lastModified": 1796122893,
-        "narHash": "sha256-uQzpsz0bX2OFFM/SyUbvl4N3J5nL1sd1f97MCLuWV3M=",
-        "rev": "0239e8531fa85b5e6c75eb4bac462c20a9aae230",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133931.0239e8531fa8/nixexprs.tar.xz?lastModified=1796122893&rev=0239e8531fa85b5e6c75eb4bac462c20a9aae230"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz"
       }
     },
     "quadlet-nix": {
@@ -434,7 +421,6 @@
         "make-shell": "make-shell",
         "nifoc-overlay": "nifoc-overlay",
         "niks3": "niks3",
-        "nixos-unstable-small": "nixos-unstable-small",
         "nixpkgs": "nixpkgs",
         "quadlet-nix": "quadlet-nix",
         "run0-sudo-shim": "run0-sudo-shim",
