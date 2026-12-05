@@ -3,7 +3,6 @@
 {
   flake-file.inputs = {
     agenix.url = "github:ryantm/agenix";
-    nixos-unstable-small.url = "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.xz";
     niks3.url = "github:Mic92/niks3";
   };
 
@@ -17,10 +16,6 @@
         {
           nix-forecast = prev.nix-forecast.override { inherit nix; };
         };
-
-      veryUnstableOverlay = final: _prev: {
-        veryUnstable = import inputs.nixos-unstable-small { inherit (final) system; };
-      };
     in
     {
       nixos =
@@ -47,7 +42,6 @@
           nixpkgs = {
             overlays = [
               lixOverlay
-              veryUnstableOverlay
             ];
           };
 
@@ -126,7 +120,6 @@
           nixpkgs = {
             overlays = [
               lixOverlay
-              veryUnstableOverlay
             ];
           };
 
