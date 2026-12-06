@@ -49,11 +49,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796352728,
-        "narHash": "sha256-WCJhx2FSyKfD6WUafVV0uQdMSzxHh6deihCY1P5zvRg=",
+        "lastModified": 1796523853,
+        "narHash": "sha256-us7bWsz1Qd5gEaOZJKHCq27pdTbzyeg4hspXWum5Jhs=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "577bc862f3874459327c8b4cdf40c276c7e3f496",
+        "rev": "63721512e2c96f940a270931d83ed79cc5e57497",
         "type": "github"
       },
       "original": {
@@ -64,11 +64,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1796472681,
-        "narHash": "sha256-wNRfrqubEzgo/gC/aVvnnsTc7qlKAdqYqGY1DnC+Zj8=",
+        "lastModified": 1796505179,
+        "narHash": "sha256-kYWwAI3cXqaExtWsP8Enso9i5Gm+BsUSKfUxjso2YVM=",
         "owner": "denful",
         "repo": "den",
-        "rev": "0cee2d4d730f13f741501ebe04e4514f9e326b94",
+        "rev": "59e362e90b18d1d02540e3f6574186d7322cc2c7",
         "type": "github"
       },
       "original": {
@@ -324,11 +324,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796436355,
-        "narHash": "sha256-/jVC4ck3fSugyu5hoBvDfsI8TpsfRTC5ogE5aRIZonw=",
-        "rev": "6d7ab780efd639f730bdf88f95f6729ce3357e79",
+        "lastModified": 1796522576,
+        "narHash": "sha256-vNkKRuc7dLOd6nI2afyq6MFB9frFYs3cNZXcj2803Ls=",
+        "rev": "984f630550bddc58dd7f72d740cde9858eaa45a8",
         "type": "tarball",
-        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/6d7ab780efd639f730bdf88f95f6729ce3357e79.tar.gz?rev=6d7ab780efd639f730bdf88f95f6729ce3357e79"
+        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/984f630550bddc58dd7f72d740cde9858eaa45a8.tar.gz?rev=984f630550bddc58dd7f72d740cde9858eaa45a8"
       },
       "original": {
         "type": "tarball",
