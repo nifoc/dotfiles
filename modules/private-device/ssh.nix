@@ -1,7 +1,18 @@
+{ den, ... }:
+
 {
   den.aspects.private-device = {
     homeManager =
-      { pkgs, lib, ... }:
+      {
+        pkgs,
+        config,
+        lib,
+        ...
+      }:
+      let
+        sshPublicKeys = den.aspects.${config.home.username}.meta.sshKeys;
+        sshPrivateKeys = lib.mapAttrs (name: _: "~/.ssh/" + name + ".pub") sshPublicKeys;
+      in
       {
         programs.ssh =
           let
@@ -10,7 +21,7 @@
                 Port = 22;
                 User = "daniel";
                 ForwardAgent = true;
-                IdentityFile = "~/.ssh/LAN.pub";
+                IdentityFile = sshPrivateKeys.LAN;
                 IdentitiesOnly = true;
               };
 
@@ -19,7 +30,7 @@
                 Port = 22;
                 User = "root";
                 ForwardAgent = true;
-                IdentityFile = "~/.ssh/LAN.pub";
+                IdentityFile = sshPrivateKeys.LAN;
                 IdentitiesOnly = true;
               };
 
@@ -27,7 +38,7 @@
                 Hostname = localIP;
                 Port = 2222;
                 User = "root";
-                IdentityFile = "~/.ssh/LAN.pub";
+                IdentityFile = sshPrivateKeys.LAN;
                 IdentitiesOnly = true;
               };
 
@@ -98,7 +109,7 @@
                 Hostname = "10.0.0.1";
                 Port = 22;
                 User = "daniel";
-                IdentityFile = "~/.ssh/LAN.pub";
+                IdentityFile = sshPrivateKeys.LAN;
                 IdentitiesOnly = true;
                 SetEnv = {
                   TERM = "xterm-256color";
@@ -110,7 +121,7 @@
                 Port = 22;
                 User = "daniel";
                 ForwardAgent = true;
-                IdentityFile = "~/.ssh/LAN.pub";
+                IdentityFile = sshPrivateKeys.LAN;
                 IdentitiesOnly = true;
               };
             }
