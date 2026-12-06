@@ -5,7 +5,7 @@
       {
         home.packages = with pkgs; [
           gallery-dl
-          ffmpeg
+          ffmpeg-headless
         ];
       };
   };

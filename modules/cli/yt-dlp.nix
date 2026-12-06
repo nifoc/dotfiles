@@ -3,7 +3,7 @@
     homeManager =
       { pkgs, config, ... }:
       let
-        inherit (pkgs) ffmpeg;
+        ffmpeg = pkgs.ffmpeg-headless;
       in
       {
         programs = {

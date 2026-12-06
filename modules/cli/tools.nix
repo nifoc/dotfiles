@@ -31,7 +31,7 @@
           dig
           exiftool
           fd
-          ffmpeg
+          ffmpeg-headless
           forgejo-cli
           glab
           glow
