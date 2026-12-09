@@ -96,7 +96,11 @@
             nsIP = "192.168.42.2";
             ports = [ 4433 ];
           };
-          services = [ "hister" ];
+          services = [
+            # hister was renamed to nogon
+            "hister"
+            "nogon"
+          ];
           quadlets = [ ];
         }
       ];
