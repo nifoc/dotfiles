@@ -128,6 +128,7 @@
         wireguard = [
           {
             name = "dl";
+            pq = false;
             veth = {
               hostIP = "192.168.42.1";
               nsIP = "192.168.42.2";
@@ -159,6 +160,7 @@
 
           {
             name = "sc";
+            pq = true;
             veth = {
               hostIP = "192.168.42.5";
               nsIP = "192.168.42.6";
@@ -182,6 +184,7 @@
 
           {
             name = "ch";
+            pq = false;
             veth = {
               hostIP = "192.168.42.9";
               nsIP = "192.168.42.10";

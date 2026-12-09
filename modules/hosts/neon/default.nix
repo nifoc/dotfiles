@@ -91,6 +91,7 @@
       netns.wireguard = [
         {
           name = "hi";
+          pq = false;
           veth = {
             hostIP = "192.168.42.1";
             nsIP = "192.168.42.2";

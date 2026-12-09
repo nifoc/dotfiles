@@ -79,9 +79,16 @@
             builtins.listToAttrs (
               lib.lists.flatten (
                 builtins.map (
-                  { name, veth, ... }:
+                  {
+                    name,
+                    veth,
+                    pq,
+                    ...
+                  }:
                   let
                     configFile = config.age.secrets."netns-wireguard-${name}-config";
+
+                    pqCmd = if pq then "mullvad-upgrade-tunnel -wg-interface wg${name}0" else "true";
                   in
                   [
                     {
@@ -129,8 +136,7 @@
                             ip link set veth${name}host0 up
                             ip -n ${name} link set veth${name}ns0 up
                             echo "Creating wg${name}0 interface ..."
-                            ip link add wg${name}0 type wireguard
-                            ip link set wg${name}0 netns ${name}
+                            ip link add wg${name}0 netns ${name} type wireguard
                             ip -n ${name} address add "$(awk 'NR == 1 {printf "%s", $2}' ${configFile.path})" dev wg${name}0
                             ip -n ${name} -6 address add "$(awk 'NR == 1 {printf "%s", $3}' ${configFile.path})" dev wg${name}0
                             ip -n ${name} link set wg${name}0 mtu 1320
@@ -138,6 +144,8 @@
                             ip -n ${name} link set wg${name}0 up
                             ip -n ${name} route add default dev wg${name}0
                             ip -n ${name} -6 route add default dev wg${name}0
+                            echo "Trying to transition to a quantum-resistant tunnel ..."
+                            ip netns exec ${name} ${pqCmd}
                             echo "Done!"
                           '';
                           ExecStop = pkgs.writers.writeBash "wg-${name}-down" ''
