@@ -3,6 +3,7 @@
 {
   flake-file.inputs = {
     agenix.url = "github:ryantm/agenix";
+    nifoc-overlay.url = "https://git.kempkens.io/daniel/nix-overlay/archive/master.tar.gz";
     quadlet-nix.url = "github:SEIAROTg/quadlet-nix";
   };
 
@@ -16,10 +17,13 @@
         pkgs,
         config,
         lib,
+        inputs',
         ...
       }:
       let
         wgConfig = den.aspects.${config.networking.hostName}.meta.netns.wireguard;
+
+        nifocPkgs = inputs'.nifoc-overlay.packages;
       in
       {
         imports = [
@@ -97,6 +101,7 @@
                           iproute2
                           sysctl
                           wireguard-tools
+                          nifocPkgs.wgephemeralpeer
                         ];
 
                         environment.WG_ENDPOINT_RESOLUTION_RETRIES = "infinity";
