@@ -37,8 +37,12 @@
 
               # mkdir -p /etc/secrets/initrd
               # chmod 700 -R /etc/secrets/
+              # ssh-keygen -t mldsa44-ed25519 -N "" -f /etc/secrets/initrd/ssh_host_mldsa44_ed25519_key
               # ssh-keygen -t ed25519 -N "" -f /etc/secrets/initrd/ssh_host_ed25519_key
-              hostKeys = [ "/etc/secrets/initrd/ssh_host_ed25519_key" ];
+              hostKeys = [
+                "/etc/secrets/initrd/ssh_host_mldsa44_ed25519_key"
+                "/etc/secrets/initrd/ssh_host_ed25519_key"
+              ];
               inherit authorizedKeys;
             };
           };
