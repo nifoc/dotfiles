@@ -21,8 +21,7 @@
         just
         rom
         (octodns.withProviders (_: [
-          octodns-providers.bind
-          inputs'.nifoc-overlay.packages.octodns-desec
+          octodns-providers.desec
         ]))
       ];
     };
