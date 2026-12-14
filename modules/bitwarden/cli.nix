@@ -36,7 +36,7 @@
           excludeShellChecks = [ "SC1090" ];
         };
 
-        pinentry = if pkgs.stdenv.hostPlatform.isDarwin then pkgs.pinentry_mac else pkgs.pinentry-tty;
+        pinentry = pkgs.pinentry-tty;
       in
       {
         programs.rbw = {
