@@ -2,3 +2,6 @@
 	path = private
 	url = ssh://forgejo@git.kempkens.io/daniel/dotfiles-private.git
 	branch = master
+[submodule "agenix"]
+	path = agenix
+	url = ssh://forgejo@git.kempkens.io/daniel/dotfiles-secrets.git
