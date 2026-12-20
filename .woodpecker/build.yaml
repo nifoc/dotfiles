@@ -14,6 +14,7 @@ clone:
     settings:
       recursive: true
       submodule_override:
+        agenix: https://git.kempkens.io/daniel/dotfiles-secrets.git
         private: https://git.kempkens.io/daniel/dotfiles-private.git
 steps:
   - name: build
