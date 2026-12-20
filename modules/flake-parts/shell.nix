@@ -29,6 +29,7 @@
               nix = pkgs.lixPackageSets.latest.lix;
             })
             just
+            git-filter-repo
           ];
 
         env.REMOTE_REPO_TYPE = "forgejo";
