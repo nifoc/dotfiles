@@ -12,7 +12,7 @@
 
   inputs = {
     agenix = {
-      url = "github:ryantm/agenix";
+      url = "github:ryantm/agenix/feature/post-quantum-age";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     darwin = {

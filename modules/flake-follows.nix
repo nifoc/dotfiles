@@ -1,7 +1,12 @@
+{ lib, ... }:
+
 {
   flake-file.inputs = {
-    agenix.inputs = {
-      nixpkgs.follows = "nixpkgs";
+    agenix = {
+      url = lib.mkForce "github:ryantm/agenix/feature/post-quantum-age";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+      };
     };
 
     deploy-rs.inputs = {

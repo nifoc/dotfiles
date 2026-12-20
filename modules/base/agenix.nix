@@ -19,7 +19,12 @@
         imports = [ inputs.agenix.darwinModules.default ];
 
         age = {
-          identityPaths = [ "${primaryUser.home}/.ssh/agenix" ];
+          key.enable = false;
+
+          identityPaths = [
+            "${primaryUser.home}/.config/age/key.txt"
+            "${primaryUser.home}/.ssh/agenix"
+          ];
         };
       };
   };
