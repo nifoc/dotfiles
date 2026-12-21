@@ -29,10 +29,12 @@
               nix = pkgs.lixPackageSets.latest.lix;
             })
             just
-            git-filter-repo
           ];
 
-        env.REMOTE_REPO_TYPE = "forgejo";
+        env = {
+          AGENIX_RULES = "agenix/agenix-rules.nix";
+          REMOTE_REPO_TYPE = "forgejo";
+        };
       };
     };
 }
