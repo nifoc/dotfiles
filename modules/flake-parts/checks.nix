@@ -6,7 +6,7 @@
       pkgs,
       lib,
       system,
-      inputs',
+      self',
       ...
     }:
     {
@@ -42,7 +42,7 @@
         nixMachines
         // {
           deploy-rs = pkgs.runCommand "test-deploy-rs" { } ''
-            ${inputs'.deploy-rs.packages.default}/bin/deploy --help > $out
+            ${self'.packages.deploy-rs}/bin/deploy --help > $out
           '';
         };
     };

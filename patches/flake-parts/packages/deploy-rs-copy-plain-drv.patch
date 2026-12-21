@@ -1,0 +1,28 @@
+Lix resolves `<drv>^out` to the unbuilt output path even under `nix copy --derivation`.
+Pass the plain `.drv` to the copy step and keep `^out` for `nix build`.
+Upstream: https://github.com/serokell/deploy-rs/issues/413
+
+--- a/src/push.rs
++++ b/src/push.rs
+@@ -489,6 +489,12 @@
+     let ssh_opts_str = data.deploy_data.merged_settings.ssh_opts.join(" ");
+
+     // copy the derivation to remote host so it can be built there
++    //
++    // `nix copy --derivation` needs the plain `.drv` path: Lix resolves
++    // `<drv>^out` to the (not yet built) output path even with `--derivation`.
++    let copy_derivation = derivation_name
++        .strip_suffix("^out")
++        .unwrap_or(derivation_name);
+     let copy_command_status = {
+         let mut copy_command = Command::new("nix");
+         copy_command
+@@ -497,7 +503,7 @@
+             .arg("--to")
+             .arg(&store_address)
+             .arg("--derivation")
+-            .arg(derivation_name)
++            .arg(copy_derivation)
+             .env("NIX_SSHOPTS", ssh_opts_str.clone());
+
+         if let Some(pb) = &data.deploy_data.progressbar {

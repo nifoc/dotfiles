@@ -14,10 +14,10 @@
   ];
 
   perSystem =
-    { pkgs, inputs', ... }:
+    { pkgs, self', ... }:
     {
       make-shells.default.packages = with pkgs; [
-        inputs'.deploy-rs.packages.default
+        self'.packages.deploy-rs
         just
         rom
         (octodns.withProviders (_: [
