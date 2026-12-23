@@ -49,7 +49,7 @@
             config = {
               DOMAIN = "https://${fqdn}";
               SIGNUPS_ALLOWED = false;
-              EXPERIMENTAL_CLIENT_FEATURE_FLAGS = "ssh-key-vault-item,ssh-agent";
+              EXPERIMENTAL_CLIENT_FEATURE_FLAGS = "ssh-ecdsa,post-quantum-ssh-keys";
 
               ROCKET_ADDRESS = "127.0.0.1";
               ROCKET_PORT = 8222;
