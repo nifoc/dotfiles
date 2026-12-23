@@ -10,7 +10,7 @@
 
     den.url = "github:denful/den";
 
-    nixpkgs.url = "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.xz";
+    nixpkgs.url = "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.zst";
 
     home-manager = {
       url = "github:nix-community/home-manager";
