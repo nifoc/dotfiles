@@ -42,7 +42,6 @@
           immich-cli
           just
           libjxl
-          mtr
           nix-tree
           lixPackageSets.latest.nix-fast-build
           lixPackageSets.latest.nix-update
