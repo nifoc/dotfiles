@@ -87,11 +87,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1797272072,
-        "narHash": "sha256-KFW8PbTm27l0LlIF98I5TprjrFcnWW5trr3DjbMG04U=",
+        "lastModified": 1798042246,
+        "narHash": "sha256-kGDkmMIvKt7Kiq3tzIa+iHVVG2SPH+6tNcbm57sp65U=",
         "owner": "serokell",
         "repo": "deploy-rs",
-        "rev": "0dda8bf218e333833cb7490fab343f86c5e26237",
+        "rev": "0ce0cab976b2b9fad4ebbe21d366300830f4a67a",
         "type": "github"
       },
       "original": {
@@ -269,11 +269,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797947730,
-        "narHash": "sha256-k43TF/UcOVGea9bDjoanhevvhwjc2xe+JACCdN8cMys=",
+        "lastModified": 1798047849,
+        "narHash": "sha256-2i31FPtlkkKcV4AMkHLDzn9FttfS43mB614vQ1CWMcY=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2bceff1495c3d01fd16f646361c7916b4c1a577c",
+        "rev": "ed41c13dd52700787c21d860c1a916e142d2bd44",
         "type": "github"
       },
       "original": {
@@ -325,11 +325,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797991442,
-        "narHash": "sha256-wqbnS6cQPXR6UwjBY2NueIdACjb8rFqOHpUwEO6RM0c=",
-        "rev": "9de08ab1d01a600780744c0f04640ba448c49d7d",
+        "lastModified": 1798073119,
+        "narHash": "sha256-3LCU7CyUHIN0G2J8OuIjMWvLrQ/wRa3FifN2/c1JfaE=",
+        "rev": "a7bfd25c3989b931a5c419b39531d546ab9e6b0f",
         "type": "tarball",
-        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/9de08ab1d01a600780744c0f04640ba448c49d7d.tar.gz?rev=9de08ab1d01a600780744c0f04640ba448c49d7d"
+        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/a7bfd25c3989b931a5c419b39531d546ab9e6b0f.tar.gz?rev=a7bfd25c3989b931a5c419b39531d546ab9e6b0f"
       },
       "original": {
         "type": "tarball",
@@ -379,15 +379,15 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797987143,
-        "narHash": "sha256-6IE/ez/zLJgjsYUi3dc/asGoKJ012D8FoxV5jEvK+fE=",
-        "rev": "fecad1098bcebbae80e4954b6fc1c8733a30027f",
+        "lastModified": 1798068300,
+        "narHash": "sha256-BgDOn4b9sUgAgrznOyE9sblFuTsjefTtHTB+48ofQjA=",
+        "rev": "4365aeb21ac258ef204a20bb47ad3c797ffdca85",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1148023.fecad1098bce/nixexprs.tar.xz?lastModified=1797987143&rev=fecad1098bcebbae80e4954b6fc1c8733a30027f"
+        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1148568.4365aeb21ac2/nixexprs.tar.zst?lastModified=1798068300&rev=4365aeb21ac258ef204a20bb47ad3c797ffdca85"
       },
       "original": {
         "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.xz"
+        "url": "https://channels.nixos.org/nixos-unstable-small/nixexprs.tar.zst"
       }
     },
     "quadlet-nix": {
