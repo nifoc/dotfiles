@@ -45,6 +45,7 @@
               "/dozer/media/TV Shows:/mnt/media/TV Shows"
               "/dozer/media/Documentaries:/mnt/media/Documentaries"
               "/dozer/MediaVault/Anime:/mnt/media/Anime"
+              "/dozer/MediaVault/Deutsche Serien:/mnt/media/Deutsche Serien"
             ];
             labels = {
               "com.centurylinklabs.watchtower.enable" = "true";
