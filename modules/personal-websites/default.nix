@@ -5,14 +5,14 @@
       let
         kempkens-io = pkgs.stdenvNoCC.mkDerivation {
           pname = "website-kempkens-io";
-          version = "2025-03-04";
+          version = "2026-12-30";
 
           src = pkgs.fetchFromGitea {
             domain = "git.kempkens.io";
             owner = "daniel";
             repo = "kempkens.io";
-            rev = "0ea179158246c23c5106f5f6efc71ec3ab938bb7";
-            hash = "sha256-0ffOc6+cgqbB4unVZIl2Jwrh0Hzp0Js0ouKiHab8+t4=";
+            rev = "3aaeac407f6ca7bc52807eb80713ce6921d7930f";
+            hash = "sha256-PRzk52/wP4fXlv4wT+t5lPerHaHD1Li51pDxR7rEfaw=";
             fetchSubmodules = true;
           };
 
@@ -38,14 +38,14 @@
 
         blog-kempkens-io = pkgs.stdenvNoCC.mkDerivation {
           pname = "website-blog-kempkens-io";
-          version = "2025-03-04";
+          version = "2026-12-30";
 
           src = pkgs.fetchFromGitea {
             domain = "git.kempkens.io";
             owner = "daniel";
             repo = "blog.kempkens.io";
-            rev = "629375ee2649e7f4934daabf13b50d0a211dea1d";
-            hash = "sha256-Ez4YoBZVKq2rj/Oi6VNmiSamsSEULorzAkJFoIPZBio=";
+            rev = "2a38400404704eb64e36ae64306cbcc8302b2bfa";
+            hash = "sha256-cVvPS+tQwYLkn0rSBMbD63fFzluiBc7eBRwtltlBe2E=";
             fetchSubmodules = true;
           };
 
