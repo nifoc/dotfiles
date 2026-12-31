@@ -269,11 +269,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798573129,
-        "narHash": "sha256-+akzL40jdH0rJhOE1eeWabsnyaHXvb7yHxktn0v2xb4=",
+        "lastModified": 1798625128,
+        "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "20766afc95ef131102f8711d0f8f3b36afcb716d",
+        "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
         "type": "github"
       },
       "original": {
@@ -325,11 +325,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798596282,
-        "narHash": "sha256-c1jDY4gfrKI1WalBu2yQoGHKYOaElrkjbYeR+Qcvn/w=",
-        "rev": "9a35c7e100cdf7174b8404ba80bfc943115dd54d",
+        "lastModified": 1798682561,
+        "narHash": "sha256-ZyhcBVQVVFtH31pRKODtmb/ta+5j2meyfVoOScSxPso=",
+        "rev": "9ef701b445fadaeba93ac9d38b31eb035c5cea7e",
         "type": "tarball",
-        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/9a35c7e100cdf7174b8404ba80bfc943115dd54d.tar.gz?rev=9a35c7e100cdf7174b8404ba80bfc943115dd54d"
+        "url": "https://git.kempkens.io/api/v1/repos/daniel/nix-overlay/archive/9ef701b445fadaeba93ac9d38b31eb035c5cea7e.tar.gz?rev=9ef701b445fadaeba93ac9d38b31eb035c5cea7e"
       },
       "original": {
         "type": "tarball",
@@ -379,11 +379,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1798556937,
-        "narHash": "sha256-kElnHRddINBIOIg7/UJb1/sMRddsDLGJvPcj7HQdxR8=",
-        "rev": "c0eafb79b26b6750abc8e131123b2c407ecdcc4b",
+        "lastModified": 1798673007,
+        "narHash": "sha256-K9TacIUZymp26JyASwCNwtlNHb66kIDw/GQVmtaawVo=",
+        "rev": "73b8f559995d5612a113631cb6a305501adac263",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1154732.c0eafb79b26b/nixexprs.tar.zst?lastModified=1798556937&rev=c0eafb79b26b6750abc8e131123b2c407ecdcc4b"
+        "url": "https://releases.nixos.org/nixos/unstable-small/nixos-27.05pre1155957.73b8f559995d/nixexprs.tar.zst?lastModified=1798673007&rev=73b8f559995d5612a113631cb6a305501adac263"
       },
       "original": {
         "type": "tarball",
