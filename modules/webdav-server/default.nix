@@ -25,7 +25,7 @@
           settings = {
             address = "127.0.0.1";
             port = 6065;
-            behindProxy = true;
+            behind_proxy = true;
             permissions = "R";
 
             users = [
