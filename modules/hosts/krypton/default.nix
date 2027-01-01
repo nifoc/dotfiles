@@ -148,7 +148,7 @@
               "unpackerr"
             ];
             quadlets = [
-              "flaresolverr"
+              "flaresolverr-dl"
               "prowlarr"
               "qbittorrent"
               "radarr"
@@ -177,6 +177,7 @@
             ];
             quadlets = [
               "calibre-web-automated"
+              "flaresolverr-sc"
               "media_browser"
               "stash"
             ];
@@ -219,6 +220,18 @@
             quadlets = [ "ytptube" ];
           }
         ];
+      };
+
+      flaresolverr = {
+        dl = {
+          ip = "192.168.42.2";
+          port = 8191;
+        };
+
+        sc = {
+          ip = "192.168.42.6";
+          port = 8191;
+        };
       };
 
       restic = {

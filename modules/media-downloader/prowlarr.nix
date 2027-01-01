@@ -38,8 +38,8 @@
           };
 
           unitConfig = {
-            Requires = [ containers.flaresolverr.ref ];
-            After = [ containers.flaresolverr.ref ];
+            Requires = [ containers.flaresolverr-dl.ref ];
+            After = [ containers.flaresolverr-dl.ref ];
           };
         };
 
